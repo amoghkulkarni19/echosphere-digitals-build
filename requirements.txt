@@ -1,0 +1,8 @@
+# Echosphere Digitals - Local Backend (server.py)
+# Uses Python 3.8+ Standard Library only (no external pip packages required):
+# - http.server
+# - socketserver
+# - json
+# - os
+# - urllib.parse
+# - datetime
